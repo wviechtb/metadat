@@ -27,6 +27,9 @@ The data frame contains the following columns:
 \details{
    The studies in this dataset examine whether the chances of receiving a grant or fellowship award differs for men and women. Note that many studies provide multiple comparisons (e.g., for different years / cohorts / disciplines). A multilevel meta-analysis model can be used to account for the multilevel structure in these data.
 }
+\note{
+   The \code{discipline} variable was recoded based on Table 2 in Marsh et al. (2007).
+}
 \source{
    Bornmann, L., Mutz, R., & Daniel, H. (2007). Gender differences in grant peer review: A meta-analysis. \emph{Journal of Informetrics}, \bold{1}(3), 226--238. \verb{https://doi.org/10.1016/j.joi.2007.03.001}
 }

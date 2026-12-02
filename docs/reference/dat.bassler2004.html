@@ -29,7 +29,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">metadat</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-3</span>
       </span>
     </div>
 
@@ -166,10 +166,12 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span>  18.87    9  0.0263</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Details of meta-analysis methods:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Meta-analysis comparing two groups with binary outcomes</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - DerSimonian-Laird estimator for tau^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Jackson method for confidence interval of tau^2 and tau</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Calculation of I^2 based on Q</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Null hypothesis: RR = 1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### Conduct subgroup analysis comparing trials with adequate blinding</span></span></span>
 <span class="r-in"><span><span class="co">### to trials with inadequate or unclear blinding</span></span></span>
@@ -211,10 +213,12 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span> Between groups 1.40    1  0.2367</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Details of meta-analysis methods:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Meta-analysis comparing two groups with binary outcomes</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - DerSimonian-Laird estimator for tau^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Jackson method for confidence interval of tau^2 and tau</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Calculation of I^2 based on Q</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Null hypothesis: RR = 1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### Conduct subgroup analysis assuming common between-study variance in subgroups</span></span></span>
 <span class="r-in"><span><span class="va">mb3s.c</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/update.html" class="external-link">update</a></span><span class="op">(</span><span class="va">mb3s</span>, tau.common <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></span>
@@ -239,6 +243,10 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span>      Q d.f. p-value</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  18.87    9  0.0263</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Test of residual heterogeneity:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      Q d.f. p-value</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  16.79    8  0.0324</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Results for subgroups (common effect model):</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>                     k   RR       95% CI     Q   I^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Adequate blinding   3 0.77 [0.58; 1.01]  2.49 19.7%</span>
@@ -255,16 +263,17 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span> Method unclear      7 0.56 [0.40; 0.78] 0.1028 0.3207</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Test for subgroup differences (random effects model):</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>                    Q d.f. p-value</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> Between groups  0.64    1  0.4245</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> Within groups  16.79    8  0.0324</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                   Q d.f. p-value</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Between groups 0.64    1  0.4245</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Details of meta-analysis methods:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Meta-analysis comparing two groups with binary outcomes</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - DerSimonian-Laird estimator for tau^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   (assuming common tau^2 in subgroups)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Jackson method for confidence interval of tau^2 and tau</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Calculation of I^2 based on Q</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Null hypothesis: RR = 1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### Use previous settings</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/pkg/meta/man/settings.meta.html" class="external-link">settings.meta</a></span><span class="op">(</span><span class="va">oldset</span><span class="op">)</span></span></span>

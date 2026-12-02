@@ -29,7 +29,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">metadat</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-3</span>
       </span>
     </div>
 
@@ -150,10 +150,12 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span>  3.62    3  0.3049</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Details of meta-analysis methods:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Meta-analysis using the generic inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - DerSimonian-Laird estimator for tau^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Jackson method for confidence interval of tau^2 and tau</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Calculation of I^2 based on Q</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Null hypothesis: HR = 1</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### Same analysis using lower and upper confidence limits</span></span></span>
 <span class="r-in"><span><span class="va">m2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/meta/man/metagen.html" class="external-link">metagen</a></span><span class="op">(</span><span class="va">HR</span>, lower <span class="op">=</span> <span class="va">lowHR</span>, upper <span class="op">=</span> <span class="va">uppHR</span>,</span></span>
@@ -164,8 +166,8 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span> Number of studies: k = 4</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Number of observations: o = 1688 (o.e = 722, o.c = 966)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>                      HR       95% CI     z p-value</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> Fixed effect model 0.89 [0.78, 1.01] -1.82  0.0687</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                      HR       95% CI   z p-value</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Fixed effect model 0.89 [0.78, 1.01] Inf       0</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Quantifying heterogeneity (with 95% CIs):</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  tau^2 = 0.006 [0.000, 0.855]; tau = 0.0777 [0.0000, 0.9244]</span>
@@ -176,10 +178,12 @@
 <span class="r-out co"><span class="r-pr">#&gt;</span>  3.62    3  0.3050</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Details of meta-analysis methods:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Meta-analysis using the generic inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Inverse variance method</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - DerSimonian-Laird estimator for tau^2</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Jackson method for confidence interval of tau^2 and tau</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - Calculation of I^2 based on Q</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - Null hypothesis: HR = 0</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### Use previous settings</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/pkg/meta/man/settings.meta.html" class="external-link">settings.meta</a></span><span class="op">(</span><span class="va">oldset</span><span class="op">)</span></span></span>

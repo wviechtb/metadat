@@ -35,7 +35,6 @@ The data frame contains the following columns:
 \note{
    The quality score of 18 given for the study by Deitrich et al. (1992) in Table 1 of Baskerville et al. (2012) appears to be a typo. This was corrected to an 8 in the present dataset.
 }
-
 \source{
    Baskerville, N. B., Liddy, C., & Hogg, W. (2012). Systematic review and meta-analysis of practice facilitation within primary care settings. \emph{Annals of Family Medicine}, \bold{10}(1), 63--74. \verb{https://doi.org/10.1370/afm.1312}
 }

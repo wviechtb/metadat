@@ -29,7 +29,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">metadat</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.7-3</span>
       </span>
     </div>
 
@@ -96,6 +96,10 @@
     <h2>Details</h2>
     <p>The studies in this dataset examine whether the chances of receiving a grant or fellowship award differs for men and women. Note that many studies provide multiple comparisons (e.g., for different years / cohorts / disciplines). A multilevel meta-analysis model can be used to account for the multilevel structure in these data.</p>
     </div>
+    <div id="note">
+    <h2>Note</h2>
+    <p>The <code>discipline</code> variable was recoded based on Table 2 in Marsh et al. (2007).</p>
+    </div>
     <div id="source">
     <h2>Source</h2>
     <p>Bornmann, L., Mutz, R., &amp; Daniel, H. (2007). Gender differences in grant peer review: A meta-analysis. <em>Journal of Informetrics</em>, <b>1</b>(3), 226–238. <a href="https://doi.org/10.1016/j.joi.2007.03.001" class="external-link">https://doi.org/10.1016/j.joi.2007.03.001</a></p>
@@ -118,40 +122,40 @@
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co">### copy data into 'dat' and examine data</span></span></span>
 <span class="r-in"><span><span class="va">dat</span> <span class="op">&lt;-</span> <span class="va">dat.bornmann2007</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">dat</span>, <span class="fl">16</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>                  study obs doctype gender   year  org   country       type                discipline</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1        Ackers (2000)   1    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship         Physical Sciences</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2        Ackers (2000)   2    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship         Physical Sciences</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3        Ackers (2000)   3    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship         Physical Sciences</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4        Ackers (2000)   4    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship         Physical Sciences</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5        Ackers (2000)   5    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6        Ackers (2000)   6    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship         Physical Sciences</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7        Ackers (2000)   7    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship   Life Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Allmendinger (2002)   1 Article    M&amp;F 1993.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9  Allmendinger (2002)   2 Article    M&amp;F 1994.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10 Allmendinger (2002)   3 Article    M&amp;F 1995.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 11 Allmendinger (2002)   4 Article    M&amp;F 1996.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 12 Allmendinger (2002)   5 Article    M&amp;F 1997.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 13 Allmendinger (2002)   6 Article    M&amp;F 1998.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 14 Allmendinger (2002)   7 Article    M&amp;F 1999.0  DFG    Europe      Grant Social Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 15      Bazeley (1998)   1 Article      F 1995.0  ARC Australia      Grant         Multidisciplinary</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 16     Bornmann (2005)   1 Article      M 1992.5  BIF    Europe Fellowship   Life Sciences / Biology</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    waward wtotal maward mtotal</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1     139    711    274   1029</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2      45    258    166    908</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3      44    236    219    928</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4      63    251     96    507</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5     157    910    252   1118</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6     114    589    460   2244</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7     381   2027    489   2275</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8       8     13     53     72</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9       5      8     53     82</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10      6      8     63     97</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 11      8     16     53     94</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 12      4     11     43     92</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 13     20     44     55     93</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 14      5     15     70    116</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 15     11     56     82    344</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 16    204   1085    430   1612</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                  study obs doctype gender   year  org   country       type</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1        Ackers (2000)   1    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2        Ackers (2000)   2    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3        Ackers (2000)   3    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4        Ackers (2000)   4    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5        Ackers (2000)   5    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6        Ackers (2000)   6    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7        Ackers (2000)   7    Grey    M&amp;F 1996.0 MSCA    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Allmendinger (2002)   1 Article    M&amp;F 1993.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  Allmendinger (2002)   2 Article    M&amp;F 1994.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10 Allmendinger (2002)   3 Article    M&amp;F 1995.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11 Allmendinger (2002)   4 Article    M&amp;F 1996.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12 Allmendinger (2002)   5 Article    M&amp;F 1997.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13 Allmendinger (2002)   6 Article    M&amp;F 1998.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14 Allmendinger (2002)   7 Article    M&amp;F 1999.0  DFG    Europe      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15      Bazeley (1998)   1 Article      F 1995.0  ARC Australia      Grant</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16     Bornmann (2005)   1 Article      M 1992.5  BIF    Europe Fellowship</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                         discipline waward wtotal maward mtotal</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1  Physical/Exact/Applied Sciences    139    711    274   1029</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2  Physical/Exact/Applied Sciences     45    258    166    908</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3  Physical/Exact/Applied Sciences     44    236    219    928</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4  Physical/Exact/Applied Sciences     63    251     96    507</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5     Social Sciences / Humanities    157    910    252   1118</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6  Physical/Exact/Applied Sciences    114    589    460   2244</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7          Life Sciences / Biology    381   2027    489   2275</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8     Social Sciences / Humanities      8     13     53     72</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9     Social Sciences / Humanities      5      8     53     82</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10    Social Sciences / Humanities      6      8     63     97</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11    Social Sciences / Humanities      8     16     53     94</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12    Social Sciences / Humanities      4     11     43     92</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13    Social Sciences / Humanities     20     44     55     93</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14    Social Sciences / Humanities      5     15     70    116</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15               Multidisciplinary     11     56     82    344</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16         Life Sciences / Biology    204   1085    430   1612</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">### load metafor package</span></span></span>
 <span class="r-in"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://www.metafor-project.org" class="external-link">metafor</a></span><span class="op">)</span></span></span>
