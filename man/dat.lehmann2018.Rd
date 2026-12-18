@@ -67,7 +67,7 @@ The data frame contains the following columns:
    Lehmann, G. K., Elliot, A. J., & Calin-Jageman, R. J. (2018). Meta-analysis of the effect of red on perceived attractiveness. \emph{Evolutionary Psychology}, \bold{16}(4). \verb{https://doi.org/10.1177/1474704918802412} \verb{https://osf.io/xy47p/}
 }
 \author{
-   Robert Calin-Jageman, \email{rcalinjageman@dom.edu}, \url{https://calin-jageman.net}
+   Robert Calin-Jageman, \email{rcalinjageman@dom.edu}, \url{https://www.calin-jageman.net}
 }
 \examples{
 ### copy data into 'dat' and examine data

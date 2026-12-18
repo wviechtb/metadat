@@ -1,6 +1,6 @@
 Package: metadat
-Version: 1.7-3
-Date: 2026-12-02
+Version: 1.7-4
+Date: 2026-12-18
 Title: Meta-Analysis Datasets
 Authors@R: c(
   person(given = "Wolfgang", family = "Viechtbauer",

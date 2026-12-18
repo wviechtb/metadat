@@ -40,7 +40,7 @@ The data frame contains the following columns:
    McCabe, D. P., & Castel, A. D. (2008). Seeing is believing: The effect of brain images on judgments of scientific reasoning. \emph{Cognition}, \bold{107}(1), 343--352. \verb{https://doi.org/10.1016/j.cognition.2007.07.017}
 }
 \author{
-   Robert Calin-Jageman, \email{rcalinjageman@dom.edu}, \url{https://calin-jageman.net}
+   Robert Calin-Jageman, \email{rcalinjageman@dom.edu}, \url{https://www.calin-jageman.net}
 }
 \examples{
 ### copy data into 'dat' and examine data

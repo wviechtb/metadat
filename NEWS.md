@@ -1,6 +1,6 @@
-# metadat 1.7-3 (2026-12-02)
+# metadat 1.7-4 (2026-12-18)
 
-- added `dat.haeuser2009` and `dat.bachmann2010`
+- added `dat.haeuser2009`, `dat.bachmann2010`, and `dat.mcclish1992`
 - recoded the `discipline` variable in `dat.bornmann2007`
 
 # metadat 1.6-0 (2026-04-29)
